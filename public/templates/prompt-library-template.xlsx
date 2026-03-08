@@ -1,0 +1,11 @@
+Prompt Library Template
+
+ID,Category,Title,Prompt,Best Tool,Expected Output,Quality Rating,Last Updated,Author
+PL-001,Production,"Shift OEE Analysis","Role: Production analyst at Bajaj Auto. Context: Shift production data with Date/Shift/Line/Product/PlannedQty/ActualQty/Rejects/DowntimeMinutes. Task: Calculate OEE by shift and line, identify top 3 improvement areas.",Copilot Excel,"OEE table with recommendations",4,2024-02-15,Workshop
+PL-002,Quality,"8D Report Generation","Role: Quality engineer at Bajaj Auto. Context: [Defect description]. Constraints: Follow 8D methodology, reference IS/ISO standards. Task: Generate complete 8D report (D1-D8).",Claude,"Complete 8D report",5,2024-02-15,Workshop
+PL-003,Maintenance,"Sensor Anomaly Detection","Role: Maintenance engineer. Context: Press motor sensor data (current, vibration, temperature). Task: Identify anomaly patterns and predict potential failures.",Claude,"Anomaly report with risk scores",4,2024-02-15,Workshop
+,,,,,,,
+,,,,,,,
+,,,,,,,
+
+Categories: Production, Quality, Maintenance, Safety, Documentation, Planning, Inventory

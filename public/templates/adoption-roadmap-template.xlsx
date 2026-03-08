@@ -1,0 +1,41 @@
+AI Adoption Roadmap Template
+
+Phase,Timeline,Objective,Key Activities,Success Metrics,Resources Needed,Risk,Status
+Explore,Month 1-2,Build AI awareness and identify opportunities,"1. Complete AI training workshop
+2. Identify top 10 use cases
+3. Evaluate tool capabilities
+4. Form AI champion team","- 100% team trained
+- Use case backlog created
+- Tool access provisioned","Training budget, Tool licenses, Champion's time",Low,Not Started
+Pilot,Month 3-4,Prove value with 2-3 quick wins,"1. Select top 3 pilot use cases
+2. Run controlled pilots
+3. Measure ROI
+4. Document learnings","- 3 pilots completed
+- ROI measured per pilot
+- User feedback collected","Pilot budget, Data access, IT support",Medium,Not Started
+Scale,Month 5-8,Expand successful pilots across departments,"1. Standardize successful workflows
+2. Create prompt libraries
+3. Train additional teams
+4. Integrate with existing systems","- 5+ departments using AI
+- Prompt library with 50+ prompts
+- Monthly AI usage metrics","Scaling budget, Change management, IT integration",High,Not Started
+Optimize,Month 9-12,Embed AI into daily operations,"1. Automate repetitive AI workflows
+2. Build custom solutions
+3. Establish governance framework
+4. Measure organizational impact","- AI in daily workflow for 80% users
+- Governance framework active
+- Measurable productivity gains","Automation tools, Custom development, Governance resources",Medium,Not Started
+
+USE CASE PRIORITIZATION MATRIX
+Use Case,Department,Impact (1-5),Ease (1-5),Priority Score,Pilot Candidate
+,,,,=Impact*Ease,
+,,,,=Impact*Ease,
+,,,,=Impact*Ease,
+,,,,=Impact*Ease,
+,,,,=Impact*Ease,
+
+STAKEHOLDER MAP
+Name,Role,Department,AI Readiness,Champion Potential,Training Priority
+,,,,,
+,,,,,
+,,,,,

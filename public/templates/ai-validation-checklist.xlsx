@@ -1,0 +1,31 @@
+AI Output Validation Checklist
+
+Checklist Item,Status,Notes,Risk Level
+"1. FACTUAL ACCURACY",,,,
+"1.1 Are all numbers/statistics verifiable?",Pending,,Medium
+"1.2 Are referenced standards (IS/ISO) correct?",Pending,,High
+"1.3 Are safety-critical values accurate?",Pending,,Critical
+"1.4 Are calculations mathematically correct?",Pending,,High
+"2. COMPLETENESS",,,,
+"2.1 Does the output address all requirements?",Pending,,Medium
+"2.2 Are all relevant factors considered?",Pending,,Medium
+"2.3 Are edge cases addressed?",Pending,,Low
+"3. SAFETY & COMPLIANCE",,,,
+"3.1 Are safety warnings included where needed?",Pending,,Critical
+"3.2 Does it comply with regulatory requirements?",Pending,,Critical
+"3.3 Are PPE requirements mentioned?",Pending,,High
+"3.4 Are LOTO procedures referenced correctly?",Pending,,Critical
+"4. APPLICABILITY",,,,
+"4.1 Is the output relevant to Bajaj context?",Pending,,Medium
+"4.2 Can it be implemented as-is?",Pending,,Medium
+"4.3 Are resource requirements realistic?",Pending,,Low
+"5. BIAS CHECK",,,,
+"5.1 Are recommendations balanced?",Pending,,Medium
+"5.2 Are multiple perspectives considered?",Pending,,Low
+"5.3 Is there supplier/vendor bias?",Pending,,Medium
+
+Risk Levels: Critical (must verify before any use), High (verify before production use), Medium (spot-check recommended), Low (review at convenience)
+Validator Name:
+Date:
+AI Tool Used:
+Prompt Used:

@@ -1,0 +1,15 @@
+RCCET Prompt Framework Template
+
+Role,Context,Constraints,Examples,Task,Assembled Prompt
+"You are a [role] at Bajaj Auto with [X] years of experience in [domain].","[Describe the situation, data available, plant context]","[Boundaries: budget, format, standards, scope]","[Show desired output format or example]","[Clear, specific task statement]","[Combined prompt]"
+"","","","","",""
+"","","","","",""
+"","","","","",""
+"","","","","",""
+
+Instructions:
+1. Fill in each column for your use case
+2. The Assembled Prompt column should combine all components
+3. Test the prompt in both Copilot and Claude
+4. Rate the quality of responses (1-5)
+5. Iterate and refine
